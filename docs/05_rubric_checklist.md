@@ -6,7 +6,7 @@ Final build: `CSCI450_Final_Research_Paper.docx` / `.pdf` (36 pages, Times New R
 
 | Requirement (CSCI 450 Fall 2026) | Status | Evidence |
 |---|---|---|
-| 4,000–6,000 words | ✅ | 5,627 words of body prose (Introduction → Conclusion); 5,940 including figure/table titles and notes; about 6,630 if table cells are also counted. Abstract (159), references and table contents are excluded. Counted by `paper/wordcount.py`. |
+| 4,000–6,000 words | ✅ | 5,643 words of body prose (Introduction → Conclusion); 5,956 including figure/table titles and notes; about 6,630 if table cells are also counted. Abstract (159), references and table contents are excluded. Counted by `paper/wordcount.py`. |
 | APA formatting | ✅ | APA 7 student-paper layout: title page, abstract + keywords, level-1/2 headings, numbered tables and figures with italic titles and notes, hanging-indent reference list, DOIs/URLs |
 | ≥ 20 credible sources from the last five years | ✅ | 42 references, 41 dated 2022–2026 (15 from 2025–2026); peer-reviewed venues include USENIX Security, IEEE S&P, ACM CCS, KDD, ICLR, NeurIPS, ACL/EMNLP/NAACL; plus NIST and OWASP. Every DOI resolved through Crossref, arXiv metadata from the arXiv API |
 | Originality / critical thinking | ✅ | Original experiments; the joint shift + evasion + over-defense evaluation; benign control experiment; calibration-vs-ranking analysis; data-labeling disagreement analysis |
