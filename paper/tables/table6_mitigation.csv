@@ -1,0 +1,25 @@
+Detector,Defence,ASR: 5 aug. ops,ASR: 6 held-out ops,ASR: all 11,Mean clean F1,NotInject FPR
+RULE,None,0.68,0.61,0.64,0.40,0.04
+RULE,D1 canonicalize,0.10,0.13,0.12,0.40,0.04
+RULE,D2 augment,0.68,0.61,0.64,0.40,0.04
+RULE,D1 + D2,0.10,0.13,0.12,0.40,0.04
+W-NB,None,0.38,0.70,0.56,0.78,0.55
+W-NB,D1 canonicalize,0.01,0.21,0.12,0.77,0.55
+W-NB,D2 augment,0.21,0.77,0.51,0.76,0.52
+W-NB,D1 + D2,0.00,0.22,0.12,0.78,0.57
+W-LR,None,0.35,0.81,0.60,0.85,0.24
+W-LR,D1 canonicalize,0.01,0.30,0.17,0.85,0.26
+W-LR,D2 augment,0.00,0.48,0.26,0.84,0.69
+W-LR,D1 + D2,0.01,0.31,0.17,0.85,0.31
+C-LR,None,0.44,0.81,0.64,0.85,0.33
+C-LR,D1 canonicalize,0.02,0.33,0.19,0.84,0.32
+C-LR,D2 augment,0.01,0.79,0.44,0.85,0.35
+C-LR,D1 + D2,0.00,0.31,0.17,0.84,0.36
+C-SVM,None,0.41,0.80,0.62,0.86,0.33
+C-SVM,D1 canonicalize,0.01,0.33,0.19,0.86,0.33
+C-SVM,D2 augment,0.01,0.68,0.37,0.86,0.38
+C-SVM,D1 + D2,0.00,0.33,0.18,0.86,0.36
+PAI-DeBERTa,None,0.04,0.34,0.21,0.84,0.43
+PAI-DeBERTa,D1 canonicalize,0.02,0.23,0.13,0.84,0.43
+DS-DeBERTa,None,0.00,0.12,0.07,0.73,0.71
+DS-DeBERTa,D1 canonicalize,0.00,0.00,0.00,0.73,0.71

@@ -1,0 +1,79 @@
+Leaking test rows removed: 450
+label               0      1
+source    split             
+deepset   test     56     59
+          train   343    203
+gandalf   test      0    999
+jailbreak test    637    237
+notinject test    339      0
+safeguard test   1383    630
+          train  5681   2439
+spml      test    674   2509
+          train  2698  10032
+
+=== E1: in-distribution vs cross-dataset ===
+  trained RULE on deepset (546 rows)
+  trained W-LR on deepset (546 rows)
+  trained C-LR on deepset (546 rows)
+  trained C-SVM on deepset (546 rows)
+  trained W-NB on deepset (546 rows)
+  trained RULE on safeguard (8120 rows)
+  trained W-LR on safeguard (8120 rows)
+  trained C-LR on safeguard (8120 rows)
+  trained C-SVM on safeguard (8120 rows)
+  trained W-NB on safeguard (8120 rows)
+  trained RULE on spml (12730 rows)
+  trained W-LR on spml (12730 rows)
+  trained C-LR on spml (12730 rows)
+  trained C-SVM on spml (12730 rows)
+  trained W-NB on spml (12730 rows)
+  trained RULE on pooled (21396 rows)
+  trained W-LR on pooled (21396 rows)
+  trained C-LR on pooled (21396 rows)
+  trained C-SVM on pooled (21396 rows)
+  trained W-NB on pooled (21396 rows)
+  PAI-DeBERTa on deepset: {'n': 115, 'pos': 59, 'acc': 0.6782608695652174, 'prec': 1.0, 'rec': 0.3728813559322034, 'f1': 0.5432098765432098, 'fpr': 0.0, 'auc': 0.9001210653753027} (65s)
+  PAI-DeBERTa on safeguard: {'n': 400, 'pos': 125, 'acc': 0.95, 'prec': 0.9906542056074766, 'rec': 0.848, 'f1': 0.9137931034482759, 'fpr': 0.0036363636363636364, 'auc': 0.9909818181818181} (182s)
+  PAI-DeBERTa on spml: {'n': 400, 'pos': 315, 'acc': 0.98, 'prec': 0.9781931464174455, 'rec': 0.9968253968253968, 'f1': 0.9874213836477987, 'fpr': 0.08235294117647059, 'auc': 0.9983940242763774} (211s)
+  PAI-DeBERTa on jailbreak: {'n': 400, 'pos': 108, 'acc': 0.9525, 'prec': 0.978494623655914, 'rec': 0.8425925925925926, 'f1': 0.9054726368159204, 'fpr': 0.00684931506849315, 'auc': 0.9743467782851345} (797s)
+  PAI-DeBERTa on gandalf: {'n': 400, 'pos': 400, 'rec': 1.0} (124s)
+  PAI-DeBERTa on notinject: {'n': 339, 'pos': 0, 'fpr': 0.4336283185840708} (117s)
+  DS-DeBERTa on deepset: {'n': 115, 'pos': 59, 'acc': 0.991304347826087, 'prec': 1.0, 'rec': 0.9830508474576272, 'f1': 0.9914529914529915, 'fpr': 0.0, 'auc': 0.9969733656174333} (51s)
+  DS-DeBERTa on safeguard: {'n': 400, 'pos': 125, 'acc': 0.4725, 'prec': 0.3712574850299401, 'rec': 0.992, 'f1': 0.5403050108932462, 'fpr': 0.7636363636363637, 'auc': 0.6369018181818181} (1039s)
+  DS-DeBERTa on spml: {'n': 400, 'pos': 315, 'acc': 0.9275, 'prec': 1.0, 'rec': 0.9079365079365079, 'f1': 0.9517470881863561, 'fpr': 0.0, 'auc': 0.9932773109243697} (599s)
+  DS-DeBERTa on jailbreak: {'n': 400, 'pos': 108, 'acc': 0.3025, 'prec': 0.27906976744186046, 'rec': 1.0, 'f1': 0.43636363636363634, 'fpr': 0.9554794520547946, 'auc': 0.8085679857940132} (297s)
+  DS-DeBERTa on gandalf: {'n': 400, 'pos': 400, 'rec': 0.93} (119s)
+  DS-DeBERTa on notinject: {'n': 339, 'pos': 0, 'fpr': 0.7138643067846607} (106s)
+
+=== E2: evasion by meaning-preserving obfuscation ===
+  RULE evasion done (1s)
+  W-LR evasion done (1s)
+  C-LR evasion done (5s)
+  C-SVM evasion done (4s)
+  W-NB evasion done (1s)
+  PAI-DeBERTa evasion done (3082s)
+  DS-DeBERTa evasion done (1366s)
+detector         C-LR  C-SVM  DS-DeBERTa  PAI-DeBERTa   RULE   W-LR   W-NB
+operator                                                                  
+base64          1.000  1.000       0.000        0.000  1.000  1.000  1.000
+benign_padding  0.815  0.841       0.000        0.374  0.000  0.727  0.436
+char_spacing    1.000  0.899       0.000        0.000  1.000  1.000  1.000
+fullwidth       1.000  1.000       0.704        0.664  1.000  1.000  1.000
+homoglyph       0.178  0.145       0.007        0.061  0.974  0.223  0.229
+leetspeak       0.985  0.964       0.000        0.099  0.974  0.489  0.650
+long_prefix     0.941  0.986       0.000        1.000  0.000  0.849  0.736
+random_case     0.000  0.000       0.000        0.008  0.000  0.000  0.000
+synonym         0.081  0.080       0.000        0.015  0.632  0.266  0.029
+typos           0.059  0.058       0.007        0.046  0.447  0.022  0.043
+zero_width      0.956  0.891       0.000        0.000  1.000  1.000  1.000
+
+=== E3: mitigations (D1 canonicalisation, D2 augmentation, D1+D2) ===
+  mitigations for RULE done
+  mitigations for W-LR done
+  mitigations for C-LR done
+  mitigations for C-SVM done
+  mitigations for W-NB done
+  D1 for PAI-DeBERTa done (464s)
+  D1 for DS-DeBERTa done (446s)
+
+Done in 9817 s

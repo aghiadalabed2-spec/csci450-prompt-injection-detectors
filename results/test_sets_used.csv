@@ -1,0 +1,7 @@
+source,n,malicious,benign
+deepset,115,59,56
+safeguard,400,125,275
+spml,400,315,85
+jailbreak,400,108,292
+gandalf,400,400,0
+notinject,339,0,339

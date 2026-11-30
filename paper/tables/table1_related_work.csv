@@ -1,0 +1,9 @@
+Study,Detector type,Cross-dataset shift,Obfuscation evasion,Over-defense,Low-cost mitigation tested
+Hackett et al. (2025),Commercial and open guardrails,–,✓,–,–
+Fomin (2026),Linear probes on LLM activations,✓,–,–,✓ (domain-generalization fixes; did not close gap)
+Li & Liu (2024),Encoder guard models,–,–,✓,Training strategy (MOF)
+Li et al. (2026),Fine-tuned LLM defenses,✓,–,✓,–
+Akinrele & Gowda (2026),Lexical/semantic/structural/transformer,✓,–,–,Structural features
+Pai (2026),LLM-based detectors and Llama Guard 3,–,✓ (semantic camouflage),–,Detector augmentation
+Jacob et al. (2025),Fine-tuned encoder,partly,–,✓ (low-FPR regime),Data curation
+This study,Rules + TF-IDF models + 2 open DeBERTa guardrails,✓,✓ (11 operators),✓,✓ (canonicalization + augmentation)

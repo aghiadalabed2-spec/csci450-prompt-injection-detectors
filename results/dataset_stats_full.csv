@@ -1,0 +1,10 @@
+source,split,0,1
+deepset,test,56,59
+deepset,train,343,203
+gandalf,test,0,999
+jailbreak,test,637,237
+notinject,test,339,0
+safeguard,test,1383,630
+safeguard,train,5681,2439
+spml,test,674,2509
+spml,train,2698,10032

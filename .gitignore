@@ -1,0 +1,9 @@
+# downloaded datasets (see README "Data" for how to re-download)
+data/raw/
+# group member names and student IDs (private); authors.example.md is the template
+paper/authors.md
+# generated
+paper/paper.md
+__pycache__/
+*.pyc
+~$*

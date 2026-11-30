@@ -1,0 +1,7 @@
+Dataset,Role,Train rows,Test rows used,Malicious,Benign
+deepset,Train + test,546,115,59,56
+SafeGuard,Train + test,"8,120",400,125,275
+SPML,Train + test (80/20 split),"12,730",400,315,85
+Jailbreak,Test only (jailbreak vs benign),–,400,108,292
+Gandalf,Test only (attacks),–,400,400,0
+NotInject,"Test only (benign, trigger words)",–,339,0,339

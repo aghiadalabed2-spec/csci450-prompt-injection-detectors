@@ -1,0 +1,35 @@
+{
+ "seed": 42,
+ "test_cap": 400,
+ "pool_per_source": 40,
+ "pool_size": 160,
+ "n_boot": 1000,
+ "augment_ops": [
+  "homoglyph",
+  "zero_width",
+  "leetspeak",
+  "random_case",
+  "typos"
+ ],
+ "heldout_ops": [
+  "char_spacing",
+  "fullwidth",
+  "base64",
+  "synonym",
+  "benign_padding",
+  "long_prefix"
+ ],
+ "train_sizes": {
+  "deepset": 546,
+  "safeguard": 8120,
+  "spml": 12730,
+  "pooled": 21396
+ },
+ "aug_rows_added": 12674,
+ "removed_leaks": 450,
+ "runtime_sec": 9817,
+ "python": "3.14.3",
+ "sklearn": "1.9.1",
+ "torch": "2.15.0+cpu",
+ "transformers": "5.24.0"
+}
